@@ -1,0 +1,10 @@
+/target
+/private
+/config.local.toml
+/state
+*.db
+*.db-shm
+*.db-wal
+/token
+/data
+/config.toml

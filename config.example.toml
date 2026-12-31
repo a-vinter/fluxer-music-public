@@ -1,0 +1,17 @@
+[fluxer]
+api_url = "https://fluxer.example.com/api/v1"
+gateway_url = "wss://fluxer.example.com/gateway?v=1&encoding=json"
+token_file = "token"
+prefix = "!"
+allowed_guilds = []
+
+[media]
+# Direct media requests are intended for trusted, private servers.
+allow_direct = true
+# proxy = "socks5://127.0.0.1:1080"
+yt_dlp = "yt-dlp"
+ffmpeg = "ffmpeg"
+
+[cache]
+directory = "data/cache"
+database = "data/tracks.db"
