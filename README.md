@@ -41,3 +41,7 @@ Cache files and track metadata survive restarts. The playback queue does not. Au
 Run `cargo test` to check the code. The optional ignored voice test requires a local LiveKit instance.
 
 Keep `token`, private config files and cached audio out of Git.
+
+## Contributing
+
+PRs, fixes and improvements are welcome. Interested in maintaining this project? Open an issue.
